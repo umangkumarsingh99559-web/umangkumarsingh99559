@@ -114,3 +114,10 @@ The tests use a temporary file, so your real `products.txt` is never changed.
 - Adding the same product to the cart several times can go above available stock. This is caught at checkout ("Insufficient stock.").
 - There is no cart view or remove-from-cart option.
 - No user login or order history.
+## Project Mentor
+
+**Mentored by:** [Mr. Satyaprakash Sethy](https://github.com/SATYAPRAKASHSETHY)
+
+**GitHub:** [@SATYAPRAKASHSETHY](https://github.com/SATYAPRAKASHSETHY)
+
+**Role:** Python Mentor / Technical Guide
