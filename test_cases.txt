@@ -1,0 +1,28 @@
+MINI E-COMMERCE SYSTEM - TEST CASES (PS No. 24)
+============================================================
+
+TC1: Normal Input
+  Input    : Menu option 1 (Add product): Laptop, Price 50000, Stock 5
+  Expected : Product added. ID:P101 | Laptop | Price:50000 | Stock:5
+  Actual   : Product added. ID:P101 | Laptop | Price:50000 | Stock:5
+  Status   : PASS
+
+TC2: Boundary/Minimum Input
+  Input    : Menu option 1 (Add product): Pen, Price 1 (minimum), Stock 0
+  Expected : Product added. ID:P101 | Pen | Price:1 | Stock:0 Warning: Pen is out of stock.
+  Actual   : Product added. ID:P101 | Pen | Price:1 | Stock:0 | Warning: Pen is out of stock.
+  Status   : PASS
+
+TC3: Invalid Input
+  Input    : (a) Add product: Mouse, Price -500 | (b) Add to cart: P999
+  Expected : (a) Invalid price. Price must be a positive number. | (b) Product P999 not found.
+  Actual   : (a) Invalid price. Price must be a positive number. | (b) Product P999 not found.
+  Status   : PASS
+
+TC4: Different Valid Scenario
+  Input    : Product P101 Laptop (Price 50000, Stock 5) | (a) Add to cart P101, Quantity 2 | (b) Checkout | (c) Delete product P101
+  Expected : (a) Laptop x2 added | Amount: 100000 | (b) Order total:100000 | Laptop stock left:3 | (c) Product Laptop deleted. Products left:0
+  Actual   : (a) Laptop x2 added | Amount: 100000 | (b) Order total:100000 | Laptop stock left:3 | (c) Product Laptop deleted. Products left:0
+  Status   : PASS
+
+Total: 4 | Passed: 4 | Failed: 0
